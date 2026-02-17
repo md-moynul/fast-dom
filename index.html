@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Event</title>
+    <style>
+        * {
+            text-align: center;
+        }
+
+        input,
+        textarea {
+            text-align: left;
+            padding: 10px;
+            font-size: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            margin-right: 10px;
+            box-shadow: 2px 5px 10px black;
+        }
+
+        .comment {
+            background-color: aqua;
+            border: 2px solid green;
+            border-radius: 25px;
+            padding: 40px;
+            text-align: left;
+        }
+
+        #add-comment {
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h1>Explore Dom Event</h1>
+        <br>
+        <br>
+        <button onclick="console.log('button clocked')">click me</button>
+        <button onclick="console.log(52)">click me</button>
+        <br>
+        <br>
+        <button id="btn-make-yellow" onclick="makeYellow()">Make Yellow</button>
+        <button id="btn-make-red" onclick="makeRed()">Make Red</button>
+        <button id="btn-make-green">Make Green</button>
+        <button id="btn-make-blue">Make blue</button>
+        <br>
+        <br>
+        <button id="btn-make-purple">Make purple</button>
+    </section>
+    <section>
+        <h1 id="page-title">login page</h1>
+        <button id="btn-update">update</button>
+
+        <h2 id="user">No User</h2>
+        <h2 id="user-name">Name</h2>
+        <input id="input-name" type="text" placeholder="Enter your  name">
+        <button id="update-name">Update</button>
+    </section>
+    <section>
+        <h1>Comment Box</h1>
+        <div id="comment-continer">
+            <h2>All comment here</h2>
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium ipsam ducimus beatae
+                hic fuga sed, magni nemo fugit repellat facilis totam autem, quam distinctio quidem veritatis dicta
+                perferendis voluptatibus aut cum. Ad sed sit, perferendis expedita esse, consequatur, consequuntur
+                assumenda at impedit minus aut. Facere eos quas dolorum sapiente esse quos quia, at ut eius facilis
+                natus iure quaerat? Molestiae adipisci labore voluptatem? Eum modi sint, voluptatem optio ducimus magnam
+                laudantium ea, esse ut vel dolorum quis accusantium reprehenderit reiciendis animi nemo impedit velit
+                deleniti error quisquam vitae nobis hic commodi necessitatibus! Dolores cupiditate, repellat, id iste
+                alias autem ducimus est, minima nisi asperiores inventore velit? Aliquid ullam voluptates eligendi!</p>
+            <p class="comment">Mollitia, ullam eaque quo repudiandae eveniet qui. Eius reiciendis dolores corrupti
+                itaque, enim possimus facilis! Iste quae ad voluptatibus magni aspernatur veritatis delectus at rem
+                nobis ipsa voluptatem accusantium odit, commodi tenetur molestias ut explicabo nostrum nam! Libero
+                magnam ut, nisi quibusdam quam maiores distinctio eveniet laudantium tempora alias dolor corrupti
+                consectetur qui praesentium, nihil explicabo. Velit molestiae adipisci earum sint error sapiente
+                laboriosam distinctio officiis tenetur ad ullam debitis eligendi rerum, nostrum rem nam id ipsum.
+                Dolores nostrum maxime perspiciatis ratione eum praesentium, rerum nesciunt repellat optio illum. Nemo,
+                voluptate ratione nesciunt aperiam magni vero officiis voluptatibus eum ex sint, recusandae maiores
+                placeat mollitia cupiditate ipsam nisi repellendus voluptatem.</p>
+            <p class="comment">Fugiat repudiandae voluptas eius earum labore facere, libero iure illum, minima
+                voluptates deleniti, facilis officia. Sed, sequi ea. Porro, quaerat. Deserunt, esse explicabo sequi odit
+                nulla labore modi vero quidem consequatur officiis neque laudantium consequuntur possimus quo at
+                cupiditate maiores veniam omnis exercitationem ab officia animi iste? Reprehenderit dolorum eius omnis
+                error id cumque ipsa provident at nam nostrum deleniti, iure animi iusto deserunt hic ea voluptatibus,
+                in repellat adipisci suscipit expedita. Id aliquid iste repellendus cum voluptas inventore ab maxime
+                nemo asperiores, suscipit accusantium modi magni accusamus fugiat expedita odit aut quidem voluptate et
+                autem. Quibusdam corrupti sapiente delectus, deleniti ex laboriosam sint ipsa quo maxime? Dicta, beatae
+                labore.</p>
+            <p class="comment">Id aut, minus libero nihil exercitationem aliquam earum voluptatum debitis, praesentium
+                ipsum sequi cumque dignissimos sed consectetur consequuntur quibusdam. Eaque aut molestias error ratione
+                provident vel voluptas, voluptates quaerat optio, commodi quas? Pariatur, quas? Est illum corrupti iusto
+                odio beatae molestias iste at ipsum totam itaque pariatur unde corporis nam suscipit quasi, officiis
+                tempora? Corporis quae sequi, temporibus eligendi non deserunt quo delectus dolorem, incidunt rem fugit
+                maxime. Minima, deleniti cumque tenetur repudiandae officia quam nemo inventore sit placeat voluptate
+                nulla assumenda architecto consequatur saepe dicta eligendi provident aperiam optio voluptatum iste
+                expedita, excepturi labore. Iste assumenda quidem, placeat saepe odio porro optio culpa officiis,
+                accusamus earum eveniet ad quo.</p>
+        </div>
+        <div id="add-comment">
+            <textarea name="" id="text-area" cols="120" rows="5"></textarea>
+            <button id="btn-comment">comment</button>
+        </div>
+    </section>
+    <section>
+        <button id="btn-mouse">Micky mouse</button>
+        <input type="text" id="name" placeholder="Enter yuor name">
+        <input type="email" id="email" placeholder="Enter yuor email">
+    </section>
+    <section>
+        <h1>Github delete</h1>
+        <h2 id="ripo">My ripo</h2>
+        <input id="input-delete" placeholder="Type delete" type="text">
+        <button id="btn-delete" disabled>delete</button>
+    </section>
+    <script>
+        const btnDelete = document.getElementById('btn-delete');
+        document.getElementById('input-delete').addEventListener('keyup', function (e) {
+            const element = e.target.value;
+
+            if (element === 'delete') {
+                console.log('delete typed');
+                btnDelete.removeAttribute('disabled')
+            }
+            else {
+                console.log('somthing else');
+                btnDelete.setAttribute('disabled', true);
+            }
+        })
+        btnDelete.addEventListener('click',function(){
+            document.getElementById('ripo').style.display = 'none'
+        })
+    </script>
+    <script src="./js/event.js"></script>
+    <script src="./js/handel.js"></script>
+    <script src="./js/comment.js"></script>
+    <script src="./js/mouse.js"></script>
+</body>
+
+</html>
